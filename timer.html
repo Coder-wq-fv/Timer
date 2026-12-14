@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Timer</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device=width, initial-scale = 1.0">
+        <link rel="stylesheet" href="timer.css">
+        <script src="timer.js" defer></script>
+    </head>
+    <body>
+        <main class="major">
+            <header class="other">
+                <h2><u>Welcome to MyTimer</u></h2>
+                <h3>-Fill in the inputs in the order: Hours, Minutes and seconds</h3>
+                <h3>-Use the Start, Pause or Restart to manage your timer</h3>
+            </header>
+            <section class="sector">
+                <input id="hrs" type="text" inputmode="numeric" maxlength="2"><p>:</p><input id="mins" type="text" inputmode="numeric" maxlength="2"><p>:</p><input id="secs" type="text" inputmode="numeric" maxlength="2">
+                <button id="submit-btn">Submit</button>
+            </section>
+            <section class="other">
+                <div class="timer">
+                    <p id="timer-display" style="text-align: center;">00:00:00</p>
+                    <div class="buttons">
+                    <button id="start-btn">Start</button>
+                    <button id="pause-btn">Pause</button>
+                    <button id="reset-btn">Reset</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #1a1320;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #F2EFF5;
+}
+.major{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:20px auto;
+    max-width: auto;
+    gap: 10px;
+
+}
+.sector{
+    padding: 10px;
+    background: #261E2F;
+    border: 1px #3D314A solid;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    width: 700px;
+    height: 150px;
+}
+p{
+    font-size: 4rem;
+    font-weight: bold;
+}
+input{
+    width: 150px;
+    height: 100px;
+    font-size: 4rem;
+    border: 2px #3D314A solid;
+    background: #A65CF2;
+    color: #F2EFF5;
+    text-align: center;
+}
+.other{
+    padding: 10px;
+    background: #261E2F;
+    border: 1px #3D314A solid;
+    border-radius: 7px;
+    width: 700px;
+    height: 150px; 
+}
+h2{
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 2.3rem;
+}
+span{
+    font-weight: bold;
+    font-size: 4.2rem;
+}
+button{
+  background: #A65CF2;
+  border: none;
+  color: #F2EFF5;
+  width: 100px;
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 20px; 
+  cursor: pointer; 
+}
+button:hover{
+    background: #923AE9;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    
+}
+#submit-btn{
+    margin: 10px;
+    align-self: center;
+}
