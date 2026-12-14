@@ -40,7 +40,7 @@ function startTimer() {
         getTime();
         document.getElementById('start-btn').innerText = 'Start';
         if (Times <= 0) {
-            pauseTimer(); 
+            timerId = null;
             displays.innerText = '00:00:00';
         }
     }, 1000);
