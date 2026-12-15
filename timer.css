@@ -42,7 +42,7 @@ input{
     text-align: center;
 }
 input::placeholder{
-    color: #F2EFF5;
+    color: #260B42;
     opacity: 1;
     font-size: 2.6rem;
     font-weight: bold;
