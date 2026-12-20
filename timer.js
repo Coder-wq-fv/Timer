@@ -5,7 +5,7 @@ let timerId = null;
 let Times = 0;
 let displays = document.getElementById('timer-display');
 document.getElementById('submit-btn').addEventListener('click', function(){
-    clearInterval(timerId)
+    clearInterval(timerId);
     timerId = null;
     let input11 = input1.value;
     let input22 = input2.value;

@@ -15,13 +15,14 @@
                 <h3>-Use the Start, Pause or Restart to manage your timer</h3>
             </header>
             <section class="sector">
-                <input id="hrs" type="text" inputmode="numeric" maxlength="2" placeholder="Hrs"><p>:</p><input id="mins" type="text" inputmode="numeric" maxlength="2" placeholder="Mins"><p>:</p><input id="secs" type="text" inputmode="numeric" maxlength="2" placeholder="Secs">
+                <input id="hrs" type="number" inputmode="numeric" maxlength="2"><p class="colon">:</p><input id="mins" type="number" inputmode="numeric" maxlength="2"><p class="colon">:</p><input id="secs" type="number" inputmode="numeric" maxlength="2">
                 <button id="submit-btn">Submit</button>
             </section>
             <section class="other">
                 <div class="timer">
                     <p id="timer-display" style="text-align: center;">00:00:00</p>
-                    <div class="buttons">
+                    <p id="notNumber"></p>
+                    <div class="buttons">    
                     <button id="start-btn">Start</button>
                     <button id="pause-btn">Pause</button>
                     <button id="reset-btn">Reset</button>
