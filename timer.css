@@ -82,7 +82,8 @@ button{
   height: 40px;
   margin-right: 10px;
   border-radius: 10px; 
-  cursor: pointer; 
+  cursor: pointer;
+  padding: 6px;
 }
 button:hover{
     background: #923AE9;
